@@ -4,46 +4,16 @@ PRACTICAL 1
 
 AIM
 ---
-Install the GCC C compiler and set up VS Code or Code::Blocks as the IDE. Compile and run the first "Hello, World!" program, and understand the program structure, preprocessor directives and the compilation flow from source code to executable.
-
-DESCRIPTION
------------
-This is the starting practical of the C lab. It sets up the working
-environment (GCC compiler plus an IDE) and runs the smallest possible C
-program so that the student understands how a C source file becomes an
-executable.
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
 
 HEADER FILES USED
 -----------------
-  - stdio.h (standard input/output library, needed for printf)
+  - stdio.h: standard input/output (printf, scanf)
 
-DATA TYPES / STRUCTURES USED
-----------------------------
-  - int (return type of main)
-
-CONCEPTS AND TYPES OF CODE USED
--------------------------------
-  - Preprocessor directive: #include <stdio.h>
-  - Program structure: header section, main() function, statements inside { }
-    braces
-  - Output statement ending with a semicolon and the escape sequence \n (new
-    line)
-  - return 0; to tell the operating system the program finished successfully
-  - Compilation flow: source code (.c) -> preprocessor -> compiler ->
-    assembler -> linker -> executable (a.out / .exe)
-
-FUNCTIONS USED
---------------
-  main(), printf()
-
-ALGORITHM / STEPS
------------------
-  1. Install GCC and VS Code / Code::Blocks and check with: gcc --version
-  2. Write the program in a file named Practical_1.c
-  3. Compile with: gcc Practical_1.c -o hello
-  4. Run the executable (./hello on Linux/Mac, hello.exe on Windows)
-  5. Observe the output: Hello, World!
+CONCEPTS USED
+-------------
+Installing the GCC compiler and an IDE (Code::Blocks), writing a simple C program, compiling it and running it. A C program starts with the #include <stdio.h> directive and the main() function, and printf() prints the output.
 
 SOURCE FILE
 -----------
-  Practical_1.c
+  Lab 1 - 2.c
