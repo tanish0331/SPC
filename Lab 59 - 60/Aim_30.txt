@@ -1,0 +1,20 @@
+==============================================================================
+PRACTICAL 30
+==============================================================================
+
+AIM
+---
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+HEADER FILES USED
+-----------------
+  - stdio.h: standard input/output (printf, scanf)
+  - string.h: string functions (strlen, strcat, strcpy, strcmp)
+
+CONCEPTS USED
+-------------
+The string functions strlen, strcat, strcpy and strcmp from <string.h>, a menu-driven program using switch-case, and reversing a string manually using two index variables.
+
+SOURCE FILE
+-----------
+  Lab 59 - 60.c
