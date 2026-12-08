@@ -4,58 +4,16 @@ PRACTICAL 16
 
 AIM
 ---
-Write a program using nested for loops to print the two star patterns shown below, where the first is a left-aligned triangle and the second is a right-aligned triangle of six rows each.
-
-a)
-*
-* *
-* * *
-* * * *
-* * * * *
-* * * * * *
-b)
-          *
-        * *
-      * * *
-    * * * *
-  * * * * *
-* * * * * *
-
-DESCRIPTION
------------
-This practical uses nested for loops to print two star (*) patterns of six
-rows: (a) a left-aligned triangle and (b) a right-aligned triangle. It builds
-the idea of an outer loop controlling rows and inner loops controlling
-columns.
+Write a program to print the following patterns:
 
 HEADER FILES USED
 -----------------
-  - stdio.h
+  - stdio.h: standard input/output (printf, scanf)
 
-DATA TYPES / STRUCTURES USED
-----------------------------
-  - int (i, j, n)
-
-CONCEPTS AND TYPES OF CODE USED
--------------------------------
-  - Nested for loops: outer loop for rows, inner loop for columns
-  - Pattern (a): row i prints i stars
-  - Pattern (b): row i first prints (n - i) spaces and then i stars, which
-    pushes the stars to the right
-  - printf("\n") after each row to move to the next line
-  - Variable n = 6 controls the number of rows
-
-FUNCTIONS USED
---------------
-  main(), printf()
-
-ALGORITHM / STEPS
------------------
-  1. Set n = 6
-  2. Pattern (a): for each row i = 1..n print i stars, then a new line
-  3. Pattern (b): for each row i = 1..n print n - i spaces, then i stars, then
-     a new line
+CONCEPTS USED
+-------------
+Nested for loops for pattern printing. The outer loop controls the rows, and the inner loops print the spaces and stars of each row.
 
 SOURCE FILE
 -----------
-  Practical_16.c
+  Lab 31 - 32.c
